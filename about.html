@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom Studio - About</title>
+  <link rel="stylesheet" href="mySheet.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Bloom Studio</h1>
+    <p>Specialty Flower Shop</p>
+  </header>
+
+  <!-- Navigation menu -->
+  <div class="topnav" id="myTopnav">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html" class="active">About</a>
+    <a href="cart.html">Cart</a>
+    <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+  </div>
+
+  <main>
+    <h2>About Bloom Studio</h2>
+    <p>Bloom Studio is a specialty flower shop. Our goal is to make sending flowers easy and beautiful.</p>
+
+    <h2>How to Order</h2>
+    <ol>
+      <li>Choose bouquets on the Products page.</li>
+      <li>Open the Cart page and check the quantities.</li>
+      <li>Fill in the form and confirm your order.</li>
+    </ol>
+    <br>
+
+    <button onclick="toggleInfo()">Show / Hide Contact Information</button>
+    <div id="contactInfo" style="display: none;">
+      <table>
+        <tr><th>Email</th><td>hello@bloomstudio.example</td></tr>
+        <tr><th>Phone</th><td>+966 50 000 0000</td></tr>
+        <tr><th>Location</th><td>Riyadh, Saudi Arabia</td></tr>
+      </table>
+    </div>
+
+    <h2>Student Details</h2>
+    <table>
+      <tr><th>Name</th><td>Leen Alaqeel</td></tr>
+      <tr><th>ID</th><td>202312223</td></tr>
+      <tr><th>University</th><td>Al-Yamamah University</td></tr>
+      <tr><th>Major</th><td>Software Engineering</td></tr>
+      <tr><th>Course</th><td>CIS 201 - Fundamentals of Web Design</td></tr>
+    </table>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Bloom Studio | Riyadh, Saudi Arabia</p>
+    <p>Leen Alaqeel - 202312223 | CIS 201</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

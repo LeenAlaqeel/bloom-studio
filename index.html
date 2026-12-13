@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom Studio - Home</title>
+  <link rel="stylesheet" href="mySheet.css">
+</head>
+<body onload="showDate()">
+  <!-- Header -->
+  <header>
+    <h1>Bloom Studio</h1>
+    <p>Specialty Flower Shop</p>
+  </header>
+
+  <!-- Navigation menu -->
+  <div class="topnav" id="myTopnav">
+    <a href="index.html" class="active">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="cart.html">Cart</a>
+    <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+  </div>
+
+  <main>
+    <h2>Welcome to Bloom Studio</h2>
+    <p id="today"></p>
+    <p>Fresh bouquets, arranged with love and delivered in Riyadh.</p>
+    <img id="mainImage" class="hero" src="images/rose.svg" alt="Featured bouquet">
+    <br>
+    <button onclick="changeImage()">Next Bouquet</button>
+
+    <h2>Featured Bouquets</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/rose.svg" alt="Rose Bouquet">
+        <h3>Rose Bouquet</h3>
+        <p>Classic pink roses for special moments.</p>
+        <p class="price">150 SAR</p>
+      </div>
+      <div class="card">
+        <img src="images/tulip.svg" alt="Tulip Bouquet">
+        <h3>Tulip Bouquet</h3>
+        <p>Soft tulips that bring spring home.</p>
+        <p class="price">120 SAR</p>
+      </div>
+      <div class="card">
+        <img src="images/sunflower.svg" alt="Sunflower Bouquet">
+        <h3>Sunflower Bouquet</h3>
+        <p>Bright sunflowers full of joy.</p>
+        <p class="price">90 SAR</p>
+      </div>
+    </div>
+
+    <h2>Why Choose Us?</h2>
+    <ul>
+      <li>Fresh flowers every day</li>
+      <li>Reasonable prices</li>
+      <li>10% discount on orders of 300 SAR or more</li>
+    </ul>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Bloom Studio | Riyadh, Saudi Arabia</p>
+    <p>Leen Alaqeel - 202312223 | CIS 201</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

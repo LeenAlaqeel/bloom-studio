@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom Studio - Products</title>
+  <link rel="stylesheet" href="mySheet.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Bloom Studio</h1>
+    <p>Specialty Flower Shop</p>
+  </header>
+
+  <!-- Navigation menu -->
+  <div class="topnav" id="myTopnav">
+    <a href="index.html">Home</a>
+    <a href="products.html" class="active">Products</a>
+    <a href="about.html">About</a>
+    <a href="cart.html">Cart</a>
+    <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+  </div>
+
+  <main>
+    <h2>Our Bouquets</h2>
+    <p id="cartMessage" class="message"></p>
+    <div class="cards">
+      <div class="card">
+        <img src="images/rose.svg" alt="Rose Bouquet">
+        <h3>Rose Bouquet</h3>
+        <p>Classic pink roses for special moments.</p>
+        <p class="price">150 SAR</p>
+        <button onclick="addToCart('rose')">Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="images/tulip.svg" alt="Tulip Bouquet">
+        <h3>Tulip Bouquet</h3>
+        <p>Soft tulips that bring spring home.</p>
+        <p class="price">120 SAR</p>
+        <button onclick="addToCart('tulip')">Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="images/sunflower.svg" alt="Sunflower Bouquet">
+        <h3>Sunflower Bouquet</h3>
+        <p>Bright sunflowers full of joy.</p>
+        <p class="price">90 SAR</p>
+        <button onclick="addToCart('sunflower')">Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="images/lily.svg" alt="Lily Bouquet">
+        <h3>Lily Bouquet</h3>
+        <p>Elegant lilies for celebrations.</p>
+        <p class="price">180 SAR</p>
+        <button onclick="addToCart('lily')">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Bloom Studio | Riyadh, Saudi Arabia</p>
+    <p>Leen Alaqeel - 202312223 | CIS 201</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
